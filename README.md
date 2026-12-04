@@ -6,6 +6,7 @@ I'm an **Assistant Manager, Distribution & Operations at Atica Global** in Pune,
 
 **What I've built**
 
+- **Leave-based task reassignment automation** (n8n, Keka API, Google Sheets, Salesforce, Jira). Moves a POC's open and incoming tasks to a cover person while they are on leave and hands them back on return. Owned end to end and live for 110+ people across Sales and Operations since Nov 2026; manager effort on leave cover fell from 2–3 hours to about 5 minutes a day. [Case study](https://rishisinghparihar07.github.io/portfolio.io/leave-reassignment.html)
 - **Email RFP alert automation** (n8n, Salesforce, Slack). Sorts inbound client emails, creates the Salesforce task and alerts the right associate. Live since Oct 2025 for 20+ associates; missed-email escalations fell from about 30% to 2–5%.
 - **Lead generation and contact enrichment** (n8n, Hyperbrowser, Appsmith, Google Maps API). An Appsmith app finds businesses near a hotel by radius and industry; an n8n backend crawls their websites and collects public contact details. In production since Feb 2026.
 - **SARAH, automated RFP submission** (core team, Operations). Cross-functional n8n product that finds and submits HotelPlanner RFPs; I wrote the BRDs and mapped the process. Live on 200+ properties, turnaround down from 24+ hours to 2–4 hours.
@@ -13,8 +14,8 @@ I'm an **Assistant Manager, Distribution & Operations at Atica Global** in Pune,
 - **Channel activation automation** (n8n, AI-assisted drafting). One form sends onboarding emails to up to 10 booking channels and tracks every follow-up. Cut activation from 10–15 days to 2–3 days.
 - **Operations analytics dashboards** (SQL, Metabase). Four dashboards, 150+ charts, built where no reporting existed: volumes, turnaround, 4-hour SLA compliance, ageing and breaches, on one SQL model that unifies Salesforce tasks and Jira tickets.
 
-Received the **Trailblazer Award** from Atica Global's CTO in Nov 2025 for building the first production automation tools in Sales & Operations.
+Received the **Trailblazer Award** from Atica Global's CTO in Dec 2025 for building the first production automation tools in Sales & Operations.
 
-**Tools I use:** n8n · Hyperbrowser · Appsmith · JavaScript · SQL (PostgreSQL) · Metabase · Salesforce · Jira Service Management · Excel · Google Sheets · REST APIs
+**Tools I use:** n8n · Keka API · Hyperbrowser · Appsmith · JavaScript · SQL (PostgreSQL) · Metabase · Salesforce · Jira Service Management · Excel · Google Sheets · REST APIs
 
 **Find me:** [Portfolio](https://rishisinghparihar07.github.io/portfolio.io/) · [LinkedIn](https://www.linkedin.com/in/rishi-singh-parihar-9b00041a3/) · [Email](mailto:rishisinghparihar5@gmail.com) · [X](https://x.com/rishisingh746)
